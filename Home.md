@@ -1,1 +1,1 @@
-Welcome to the CTBUtilityModpack wiki!
+Welcome to the CTB's Utility Modpack wiki!
